@@ -13,7 +13,7 @@ This project analyzes student survey data to understand the impact of social med
 
 ## DASHBOARD SCREENSHOT
 
-C:\Users\ACER\OneDrive\Pictures\Screenshots
+<img width="1901" height="1033" alt="DASHBOARD" src="https://github.com/user-attachments/assets/43923503-2f08-494c-b17e-d38620f891a0" />
 
 ## CHARTS
 
